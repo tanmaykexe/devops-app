@@ -1,0 +1,18 @@
+Disk Usage Report - Sat Feb  7 06:02:19 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         108G   94G   14G  88% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  500K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             108G   94G   14G  88% /mnt/c
+E:\              66G   50G   17G  76% /mnt/e
+F:\              66G  4.0G   62G   7% /mnt/f
+tmpfs           381M   20K  381M   1% /run/user/1000
